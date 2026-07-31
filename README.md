@@ -27,6 +27,13 @@ About Me:
 [![Email](https://img.shields.io/badge/Email-saahosourav905%40gmail.com-D14836?style=plastic&logo=gmail&logoColor=white)](mailto:saahosourav905@gmail.com)
 
 ---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sourabhops/sourabhops/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</p>
+
 ![](https://komarev.com/ghpvc/?username=sourabhops&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
