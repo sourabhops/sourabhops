@@ -11,11 +11,10 @@ About Me:
 ![](https://streak-stats.demolab.com/?user=sourabhops&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sourabhops&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sourabhops&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## 🌐 Socials
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=sourabhops&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=plastic&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sourabh-cloud-engineer/)
+[![Email](https://img.shields.io/badge/Email-saahosourav905%40gmail.com-D14836?style=plastic&logo=gmail&logoColor=white)](mailto:saahosourav905@gmail.com)
 
 ---
 [![](https://komarev.com/ghpvc/?username=sourabhops&icon=0&color=0)](https://visitcount.itsvg.in)
