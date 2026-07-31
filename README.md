@@ -28,12 +28,6 @@ About Me:
 
 ---
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sourabhops/sourabhops/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</p>
-
 ![](https://komarev.com/ghpvc/?username=sourabhops&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
