@@ -30,7 +30,7 @@ About Me: <br>
 ---
 
 ![snake gif](https://github.com/userharsh911/userharsh911/blob/output/github-snake-dark.svg)
-<p align="center">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=sourabhops&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
