@@ -28,3 +28,6 @@ About Me: <br>
 [![Email](https://img.shields.io/badge/Email-saahosourav905%40gmail.com-D14836?style=plastic&logo=gmail&logoColor=white)](mailto:saahosourav905@gmail.com)
 
 ---
+
+![snake gif](https://github.com/userharsh911/userharsh911/blob/output/github-snake-dark.svg)
+![](https://komarev.com/ghpvc/?username=userharsh911&color=blue)
