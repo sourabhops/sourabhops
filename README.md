@@ -25,7 +25,6 @@ About Me: <br>
 ## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=plastic&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sourabh-cloud-engineer/)
-[![Email](https://img.shields.io/badge/Email-saahosourav905%40gmail.com-D14836?style=plastic&logo=gmail&logoColor=white)](mailto:saahosourav905@gmail.com)
 
 ---
 <p align="left">
